@@ -1,2 +1,25 @@
-version: 0.6.3
-file: https://github.com/FDKAJFHASFHWFU0F43USIPAJDFKLSDAJFSDKLFA/kity/releases/latest/download/PayNode-0.6.3.zip
+version: 0.6.5
+file: PayNode-0.6.5.zip
+size: 161664166
+sha256: ba3358a1410a748fb1f399ec9c6f8a6f189bfb2510335cedd00a993ac05733b4
+files:
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.001
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.002
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.003
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.004
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.005
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.006
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.007
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.008
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.009
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.010
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.011
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.012
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.013
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.014
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.015
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.016
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.017
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.018
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.019
+  - url: https://paynode-app.nyrch.workers.dev/app/0.6.5/PayNode-0.6.5.zip.020
